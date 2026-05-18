@@ -1,0 +1,6 @@
+# Temporary uploaded files
+temp/*
+!temp/.gitkeep
+
+# Keep the directory structure
+!.gitignore

@@ -1,0 +1,36 @@
+{
+  "name": "projecttwo",
+  "version": "1.0.0",
+  "description": "Full-stack image upload and management system",
+  "main": "index.js",
+  "scripts": {
+    "server": "node src/index.js",
+    "client": "cd src/view && npm run dev",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "build": "cd src/view && npm run build",
+    "preview": "cd src/view && npm run preview"
+  },
+  "keywords": [
+    "image",
+    "upload",
+    "cloudinary",
+    "mern",
+    "react",
+    "express"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "cloudinary": "^2.10.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongoose": "^9.6.2",
+    "multer": "^2.1.1",
+    "multer-storage-cloudinary": "^2.2.1"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
